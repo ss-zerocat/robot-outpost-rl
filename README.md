@@ -29,4 +29,6 @@ if steps % TARGET_NETWORK_FREQUENCY == 0:
 
 3 запуска с сидами 1,2,3.
 
-![График бейзлайна](baseline.png)
+![График бейзлайна](baseline1.png)
+
+![График сравнения](baseline.png)
